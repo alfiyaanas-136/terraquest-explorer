@@ -15,6 +15,20 @@ A responsive travel discovery web application built with **React and JavaScript*
 - **Responsive Design:** Optimized layouts for desktop, tablet, and mobile devices.
 - **Loading and Error States:** Handle API requests, loading indicators, and unavailable information.
 
+## 📸 Screenshots
+
+### Homepage
+![TerraQuest Explorer Homepage](./screenshots/homepage.png)
+
+### Destination Packages
+![Destination Packages](./screenshots/destination-packages.png)
+
+### Explore
+![Explore Destinations](./screenshots/explore.png)
+
+### Experiences
+![Travel Experiences](./screenshots/experiences.png)
+
 ## 🛠️ Tech Stack
 
 **Frontend**
