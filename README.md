@@ -1,59 +1,87 @@
-# TerraQuest Explorer
+# TerraQuest Explorer 🌍
 
-A responsive travel discovery web application built with React. Explore destinations around the world, discover travel experiences, view destination images, and check current weather information.
+A responsive travel discovery web application built with **React and JavaScript**. TerraQuest Explorer helps users discover destinations around the world, explore travel experiences, search for locations, view destination images, check current weather conditions, and explore locations through interactive maps.
 
-## Features
+## ✨ Features
 
 - **Destination Search:** Search for destinations using location-based search.
-- **Popular Destinations:** Discover featured destinations around the world.
-- **Latest Trips:** Explore selected travel destinations.
-- **Explore by Experience:** Browse experiences such as adventure, beaches, culture, food, nature, and city life.
-- **Destination Details:** View destination information and related content.
-- **Weather Information:** Retrieve current weather conditions for destinations.
-- **Interactive Maps:** View destination locations on a map.
-- **Destination Images:** Retrieve relevant destination images from Wikimedia Commons.
-- **Responsive Design:** Optimised layouts for desktop, tablet, and mobile screens.
-- **Loading and Error States:** Handle API requests and unavailable information.
+- **Popular Destinations:** Discover featured destinations from around the world.
+- **Latest Trips:** Explore selected travel destinations and trip inspiration.
+- **Explore by Experience:** Browse adventure, beaches, culture, food, nature, and city life experiences.
+- **Destination Details:** Explore destination information and related travel content.
+- **Weather Information:** Retrieve current weather conditions for selected destinations.
+- **Interactive Maps:** Explore destination locations using interactive maps.
+- **Destination Images:** Display relevant destination images using Wikimedia Commons.
+- **Responsive Design:** Optimized layouts for desktop, tablet, and mobile devices.
+- **Loading and Error States:** Handle API requests, loading indicators, and unavailable information.
 
-## Tech Stack
+## 🛠️ Tech Stack
 
+**Frontend**
 - React
 - JavaScript (ES6+)
-- Vite
+- HTML5
+- CSS3
 - React Router
-- CSS
 - Lucide React
+
+**Development Tools**
+- Vite
+- ESLint
+- npm
+- Git and GitHub
+
+**API Integration**
 - REST APIs
+- Fetch API
 
-## APIs Used
+## 🌐 APIs Used
 
-- **Open-Meteo Geocoding API:** Location search and coordinates.
-- **Open-Meteo Weather API:** Current destination weather.
-- **Wikimedia Commons API:** Destination images.
+| API | Purpose |
+|---|---|
+| Open-Meteo Geocoding API | Location search and geographic coordinates |
+| Open-Meteo Weather API | Current destination weather information |
+| Wikimedia Commons API | Destination images |
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
-src/
-├── assets/
-├── components/
-├── data/
-├── pages/
-└── services/
-    ├── geocodingApi.js
-    ├── imageApi.js
-    └── weatherApi.js
+terraquest-explorer/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── data/
+│   ├── pages/
+│   ├── services/
+│   │   ├── geocodingApi.js
+│   │   ├── imageApi.js
+│   │   └── weatherApi.js
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+├── package.json
+├── package-lock.json
+└── README.md
 ```
 
-## Getting Started
+## 🚀 Getting Started
+
+Follow these instructions to run the project locally.
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/alfiyaanas-136/terraquest-explorer.git
 ```
 
-### 2. Navigate to the project folder
+### 2. Navigate to the project directory
 
 ```bash
 cd terraquest-explorer
@@ -71,19 +99,27 @@ npm install
 npm run dev
 ```
 
-## Available Scripts
+Open the local URL displayed in your terminal to explore the application.
+
+## 📜 Available Scripts
 
 | Command | Description |
 |---|---|
 | `npm run dev` | Starts the development server |
-| `npm run build` | Creates a production build |
+| `npm run build` | Creates an optimized production build |
 | `npm run lint` | Runs ESLint checks |
 | `npm run preview` | Previews the production build |
 
-## Project Status
+## 📌 Project Status
 
-The core application features, API integrations, responsive layouts, and main pages have been implemented.
+The core application features, destination discovery experience, API integrations, responsive layouts, and main pages have been implemented.
 
-## Author
+The project is undergoing final code verification, production deployment, and portfolio preparation.
+
+## 👩‍💻 Author
 
 Developed as a React portfolio project.
+
+## 📄 License
+
+This project is created for educational and portfolio purposes.
