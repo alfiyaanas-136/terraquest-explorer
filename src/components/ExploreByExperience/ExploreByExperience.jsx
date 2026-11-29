@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 
 import './ExploreByExperience.css';
+import { Link } from 'react-router-dom';
 
 const experiences = [
   { name: 'Adventure', icon: Triangle },
@@ -23,7 +24,7 @@ const experiences = [
   { name: 'Culture', icon: Landmark },
 ];
 
-const ExploreByExperience = ({onExperienceSelect}) => {
+const ExploreByExperience = () => {
   return (
     <section className='exp-section' id="experiences">
         <div className='exp-container'>
@@ -48,26 +49,21 @@ const ExploreByExperience = ({onExperienceSelect}) => {
                         const Icon = experiences.icon;
 
                         return (
-                            <button
-                                type='button'
+                            <Link
+                                to={`/worldwide-destinations?category=${encodeURIComponent(experiences.name)}`}
                                 className='exp-card'
                                 key={experiences.name}
-                                onClick={() => 
-                                    onExperienceSelect?.(experiences.name)
-                                }
                             >
                                 <Icon className="exp-icon" />
                                 <span>{experiences.name}</span>
-                            </button>
+                            </Link>
                         );
                     })
 
                     }
-
-
-
-                    
                 </div>
+
+               
             </div>
         </div>
     </section>

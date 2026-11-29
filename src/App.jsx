@@ -9,8 +9,8 @@ import NotFound from './pages/NotFound';
 import About from './pages/About';
 import './App.css';
 import Header from './components/Header/Header';
-
-
+import WorldwideDestinations from './pages/WorldwideDestinations';
+import DestinationPackages from './pages/DestinationPackages';
 function App() {
   return (
     <div className='app'>
@@ -23,8 +23,10 @@ function App() {
           <Route path="/explore" element={<Explore />} />
           <Route path="/destination/:id" element={<DestinationDetails />}/>
           <Route path="/experiences" element={<Experiences />}/>
-          <Route path="*" element={<NotFound />} />
+          <Route path="/worldwide-destinations" element={<WorldwideDestinations />}/>
+          <Route path="/destination-packages/:id" element={<DestinationPackages />}/>
           <Route path="/about" element={<About />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </div>
     </div>

@@ -1,0 +1,617 @@
+
+.packages-page {
+    width: 100%;
+    min-height: 100vh;
+    background: #f5f8fa;
+    color: #031927;
+    overflow: hidden;
+}
+
+/* ================================
+   DESTINATION HERO
+================================ */
+
+.destination-hero {
+    position: relative;
+    height: 430px;
+    overflow: hidden;
+}
+
+.destination-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.destination-hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(3, 25, 39, 0.85),
+        rgba(3, 25, 39, 0.2)
+    );
+}
+
+.destination-hero-content {
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    max-width: 650px;
+    color: #ffffff;
+}
+
+.destination-hero-content span {
+    display: inline-block;
+    padding: 7px 14px;
+    background: #32baff;
+    color: #031927;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.destination-hero-content h1 {
+    font-size: 48px;
+    margin: 18px 0 12px;
+}
+
+.destination-hero-content p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* ================================
+   DESTINATION PACKAGES
+================================ */
+
+.destination-booking-container {
+    width: 92%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 60px 0 45px;
+}
+
+.destination-packages-column {
+    min-width: 0;
+}
+
+.packages-heading {
+    margin-bottom: 25px;
+}
+
+.packages-heading h2 {
+    color: #031927;
+    font-size: 30px;
+    margin: 0 0 10px;
+}
+
+.packages-heading p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+/* PACKAGE CARDS */
+
+.packages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.package-card {
+    display: flex;
+    min-width: 0;
+    min-height: 360px;
+    background: #ffffff;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.package-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.10);
+}
+
+.package-card-content {
+    padding: 18px 15px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.package-card h3 {
+    color: #031927;
+    font-size: 18px;
+    line-height: 1.4;
+    margin: 0 0 12px;
+}
+
+.package-card p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.package-duration,
+.package-price {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 17px;
+    color: #475569;
+    font-size: 13px;
+}
+
+.package-duration strong {
+    color: #031927;
+}
+
+.package-price strong {
+    color: #031927;
+    font-size: 16px;
+}
+
+/* ENQUIRE NOW BUTTON */
+
+.package-enquiry-btn {
+    width: 100%;
+    margin-top: auto;
+    padding: 11px 8px;
+    background: #078cff;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.package-enquiry-btn:hover {
+    background: #006fd1;
+}
+
+/* ================================
+   INFORMATION FOOTER
+================================ */
+
+.destination-information-footer {
+    width: 92%;
+    max-width: 1600px;
+    margin: 0 auto 60px;
+    padding: 35px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 35px;
+    background: #ffffff;
+    border-radius: 13px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* FOOTER SECTIONS */
+
+.destination-information-footer .why-book-section,
+.destination-information-footer .more-queries-section {
+    min-width: 0;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.destination-information-footer .why-book-section h2,
+.destination-information-footer .more-queries-section h2 {
+    color: #031927;
+    font-size: 21px;
+    line-height: 1.4;
+    margin: 0 0 20px;
+}
+
+/* BENEFITS GRID */
+
+.why-book-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.destination-information-footer .why-book-section ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px 20px;
+}
+
+.why-book-section li {
+    position: relative;
+    padding-left: 23px;
+    color: #475569;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.why-book-section li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #078dc4;
+    font-weight: 700;
+}
+
+/* CONTACT INFORMATION */
+
+.more-queries-section {
+    border-left: 1px solid #e2e8f0;
+    padding-left: 30px;
+}
+
+.more-queries-section p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.contact-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #078cff;
+}
+
+.contact-detail strong {
+    color: #031927;
+    margin-bottom: 3px;
+}
+
+.contact-detail a {
+    color: #078dc4;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-detail a:hover {
+    text-decoration: underline;
+}
+
+/* ================================
+   ENQUIRY MODAL
+================================ */
+
+/* BACKDROP */
+
+.enquiry-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: none;
+    background: rgba(3, 25, 39, 0.65);
+    z-index: 1000;
+    cursor: default;
+}
+
+/* MODAL WRAPPER */
+
+.enquiry-modal-wrapper {
+    position: fixed;
+    inset: 0;
+    z-index: 1001;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    pointer-events: none;
+}
+
+/* MODAL CONTAINER */
+
+.enquiry-modal {
+    width: 100%;
+    max-width: 720px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 28px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
+    pointer-events: auto;
+}
+
+/* MODAL HEADER */
+
+.enquiry-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+.enquiry-modal-header h2 {
+    margin: 0 0 8px;
+    color: #031927;
+    font-size: 25px;
+}
+
+.enquiry-modal-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.enquiry-modal-close {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #f1f5f9;
+    color: #031927;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.enquiry-modal-close:hover {
+    background: #e2e8f0;
+}
+
+/* MODAL FORM */
+
+.package-enquiry-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.enquiry-modal .package-enquiry-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 0;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group label {
+    color: #031927;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 12px;
+    border: 1px solid #d5e0e7;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #031927;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #078dc4;
+    box-shadow: 0 0 0 2px rgba(7, 141, 196, 0.10);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.enquiry-modal .form-group:last-of-type {
+    grid-column: 1 / -1;
+}
+
+/* SUBMIT BUTTON */
+
+.submit-enquiry-btn {
+    width: 100%;
+    padding: 13px;
+    background: #078cff;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.submit-enquiry-btn:hover {
+    background: #006fd1;
+}
+
+.enquiry-modal .submit-enquiry-btn {
+    grid-column: 1 / -1;
+}
+
+/* SUCCESS MESSAGE */
+
+.enquiry-success {
+    margin-top: 15px;
+    padding: 12px;
+    background: #e8f8ef;
+    color: #176b3a;
+    border: 1px solid #b9e8cb;
+    border-radius: 7px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* ================================
+   NOT FOUND
+================================ */
+
+.packages-not-found {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.packages-not-found h1 {
+    color: #031927;
+}
+
+.packages-not-found a {
+    color: #078dc4;
+}
+
+/* ================================
+   TABLET RESPONSIVE
+================================ */
+
+@media (max-width: 1100px) {
+    .destination-booking-container {
+        width: 94%;
+    }
+
+    .packages-grid {
+        gap: 10px;
+    }
+
+    .package-card-content {
+        padding: 15px 11px;
+    }
+
+    .package-card h3 {
+        font-size: 16px;
+    }
+}
+
+/* ================================
+   SMALLER SCREENS
+================================ */
+
+@media (max-width: 850px) {
+    .packages-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .destination-information-footer {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 25px;
+    }
+
+    .destination-information-footer .more-queries-section {
+        padding-left: 0;
+        padding-top: 25px;
+        border-left: none;
+        border-top: 1px solid #e2e8f0;
+    }
+}
+
+/* ================================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 600px) {
+    .destination-hero {
+        height: 320px;
+    }
+
+    .destination-hero-content {
+        left: 6%;
+        right: 6%;
+    }
+
+    .destination-hero-content h1 {
+        font-size: 30px;
+    }
+
+    .destination-hero-content p {
+        font-size: 14px;
+    }
+
+    .destination-booking-container {
+        width: 90%;
+        padding: 40px 0;
+    }
+
+    .packages-heading h2 {
+        font-size: 25px;
+    }
+
+    .packages-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .package-card-content {
+        padding: 22px;
+    }
+
+    .package-card h3 {
+        font-size: 19px;
+    }
+
+    .package-card p {
+        font-size: 14px;
+    }
+
+    .package-enquiry-btn {
+        font-size: 14px;
+    }
+
+    /* INFORMATION FOOTER */
+
+    .destination-information-footer {
+        width: 90%;
+        margin-bottom: 40px;
+        padding: 22px;
+    }
+
+    .destination-information-footer .why-book-section ul {
+        grid-template-columns: 1fr;
+    }
+
+    /* ENQUIRY MODAL */
+
+    .enquiry-modal-wrapper {
+        padding: 12px;
+    }
+
+    .enquiry-modal {
+        max-height: 94vh;
+        padding: 20px;
+    }
+
+    .enquiry-modal-header h2 {
+        font-size: 21px;
+    }
+
+    .enquiry-modal .package-enquiry-form {
+        grid-template-columns: 1fr;
+    }
+
+    .enquiry-modal .form-group:last-of-type,
+    .enquiry-modal .submit-enquiry-btn {
+        grid-column: auto;
+    }
+}
