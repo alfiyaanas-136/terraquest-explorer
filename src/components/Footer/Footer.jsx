@@ -33,10 +33,10 @@ const Footer = () => {
           <div className="footer-links">
             <h4>Quick Links</h4>
 
-            <a href="#home">Home</a>
-            <a href="#popular">Explore</a>
-            <a href="#experiences">Experiences</a>
-            <a href="#about">About</a>
+            <a href="/">Home</a>
+            <a href="/explore">Explore</a>
+            <a href="/experiences">Experiences</a>
+            <a href="/about">About</a>
           </div>
 
           {/* Explore Links */}
